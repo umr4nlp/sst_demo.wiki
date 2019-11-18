@@ -54,6 +54,7 @@
 7. Aspectual links
     * [xinhua_1](https://github.com/umr4nlp/sst_demo/blob/master/annotations/xinhua_1.sst.txt#L335)
     * snt1
+    * `initiate`
 
 8. Quantification
     * [xinhua_1](https://github.com/umr4nlp/sst_demo/blob/master/annotations/xinhua_1.sst.txt#L367)
