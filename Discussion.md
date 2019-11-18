@@ -64,6 +64,7 @@
     * what should the main predicate of conterfactual statements link to, i.e. what should be its head?
         * [xinhua_1](https://github.com/umr4nlp/sst_demo/blob/master/annotations/xinhua_1.sst.txt#L484)
         * snt12, snt16, snt17
+        * as Discourse Relation: 'Comparison', 'Contingency', 'Temporal'
 
 10. Error in AMRs?
     * What if we suspect there exists an error in the original AMR of the sentence?
