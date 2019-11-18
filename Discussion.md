@@ -38,10 +38,11 @@
           Specifically Russian prosecutors charged that Pope had stolen secrets relating to a high-speed Russian torpedo.
           :modality(
             A: n-ary relation
-                pos(aut, s3p3/Russian_prsecutors, s3s/steal-01)
+                pos(aut, s3p3/Russian_prosecutors, s3s/steal-01)
+                pos(aut, neg(s3p3/Russian_prosecutors, s3s/steal-01)
               B: sequence of triples
-                pos(aut, s3p3/Russian_prsecutors)
-                pos(s3p3/Russian_prsecutors, s3s/steal-01) 
+                pos(aut, s3p3/Russian_prosecutors)
+                pos(s3p3/Russian_prosecutors, s3s/steal-01) 
         )
 
       ```
